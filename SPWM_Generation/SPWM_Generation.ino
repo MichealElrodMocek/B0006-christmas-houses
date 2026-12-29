@@ -64,7 +64,7 @@ void setup(){
        /*0000000
          1 TOV1 Flag interrupt enable. 
        */
-    ICR1 = 1600;     // Period for 16MHz crystal, for a switching frequency of 100KHz for 200 subdevisions per 50Hz sin wave cycle.
+    ICR1 = 1600;     // Period for 16MHz crystal, for a switching frequency of 10KHz for 200 subdevisions per 50Hz sin wave cycle.
     sei();             // Enable global interrupts.
     DDRB = 0b01100000; // Set PB1 and PB2 as outputs.
     pinMode(2,OUTPUT);
